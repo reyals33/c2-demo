@@ -327,7 +327,7 @@
   }
 
   function setLinks(ip) {
-    const base = `http://${ip}`
+    const base = 'https://c2.vagabonzai.com'
     document.getElementById('link-robot1').href = `${base}/robot1`
     document.getElementById('link-robot2').href = `${base}/robot2`
     document.getElementById('link-drone1').href = `${base}/drone1`
@@ -360,7 +360,7 @@
     btn.textContent = '⬛ Open Overview →'
     btn.className = 'btn-launch ready'
     btn.disabled = false
-    btn.onclick = () => window.open(`http://${ip}/overview`, '_blank')
+    btn.onclick = () => window.open('https://c2.vagabonzai.com/overview', '_blank')
     setLinks(ip)
   }
 
